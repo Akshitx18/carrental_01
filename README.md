@@ -86,8 +86,4 @@ https://luxedrive.infinityfree.io
 ## 👨‍💻 Developed By
 
 **Akshit**
-BCA Student | Web Developer | PHP & MySQL Enthusiast
-
----
-
-⭐ If you found this project useful, don't forget to **Star** this repository.
+BCA Student | Web Developer | PHP & MySQL EnthusiastI
