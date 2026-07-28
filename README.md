@@ -72,17 +72,6 @@ https://luxedrive.infinityfree.io
 
 ---
 
-## 📸 Screenshots
-
-> Add screenshots of:
-- Home Page
-- Login Page
-- Car Listing
-- Booking Page
-- Admin Dashboard
-
----
-
 ## 👨‍💻 Developed By
 
 **Akshit**
