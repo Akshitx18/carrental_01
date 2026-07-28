@@ -56,7 +56,7 @@ README.md
 5. Open your browser and visit:
 
 ```text
-http://localhost/car-rental/index.php
+https://luxedrive.infinityfree.io
 ```
 
 ---
